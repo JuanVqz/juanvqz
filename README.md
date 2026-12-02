@@ -18,6 +18,10 @@ Read more at [juanvasquez.dev](https://www.juanvasquez.dev), or find me on [Link
 ### 📕 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+### [Contributing to maquina-components: Two PRs From Day One](<https://www.juanvasquez.dev/blog/contributing-to-maquina-components-fixing-engine-helpers/>)<br><sub>Dec 1, 2026</sub>
+While installing maquina-components in my project, I hit a NoMethodError for sidebar\_open?. What started as “maybe I’m doing something wrong” turned into a deep dive into how Rails…<br>
+<img src=".github/assets/divider.svg" width="100%" height="1" alt="">
+
 ### [Updating a ROM Hack Without Losing 48 Hours of Pokémon](<https://www.juanvasquez.dev/blog/updating-a-rom-hack-without-losing-your-save/>)<br><sub>Nov 24, 2026</sub>
 I have been playing Pokémon Recharged Yellow on my Miyoo Mini+ for a while. How long, I only found out halfway through this post: the save screen says 48 hours. Then I noticed the…<br>
 <img src=".github/assets/divider.svg" width="100%" height="1" alt="">
@@ -52,10 +56,6 @@ My blog has been connected to dev.to’s “Publishing to DEV Community from RSS
 
 ### [A Game About Juan, Installed by Juan](<https://www.juanvasquez.dev/blog/guacamelee/>)<br><sub>Oct 1, 2026</sub>
 I wanted Guacamelee! because it is about luchadores. Then I found out the luchador is called Juan Aguacate, which is my name, and wanting it turned into needing it. It is a…<br>
-<img src=".github/assets/divider.svg" width="100%" height="1" alt="">
-
-### [Installing maquina-components in a Rails App](<https://www.juanvasquez.dev/blog/installing-maquina-components-in-a-rails-app/>)<br><sub>Sep 29, 2026</sub>
-I recently migrated MayStore, a multitenant order management app, from 520 lines of custom CSS to maquina-components. This post covers what it takes, what worked well, and a few…<br>
 <img src=".github/assets/divider.svg" width="100%" height="1" alt="">
 
 <!-- BLOG-POST-LIST:END -->
