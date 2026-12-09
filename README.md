@@ -18,6 +18,10 @@ Read more at [juanvasquez.dev](https://www.juanvasquez.dev), or find me on [Link
 ### 📕 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+### [Rescuing 20,000 Immich Photos From Two No-Name SSDs](<https://www.juanvasquez.dev/blog/rescuing-immich-photos-from-no-name-ssds/>)<br><sub>Dec 8, 2026</sub>
+My home server ran Immich in Docker. The photos lived on two 1 TB SSDs, sold to me as Kingston, one per Immich install. Then the server started losing disks. I pulled both SSDs,…<br>
+<img src=".github/assets/divider.svg" width="100%" height="1" alt="">
+
 ### [Contributing to maquina-components: Two PRs From Day One](<https://www.juanvasquez.dev/blog/contributing-to-maquina-components-fixing-engine-helpers/>)<br><sub>Dec 1, 2026</sub>
 While installing maquina-components in my project, I hit a NoMethodError for sidebar\_open?. What started as “maybe I’m doing something wrong” turned into a deep dive into how Rails…<br>
 <img src=".github/assets/divider.svg" width="100%" height="1" alt="">
@@ -52,10 +56,6 @@ I have two handhelds and a folder of games on my laptop. Getting a game from the
 
 ### [Cross-Posting Full Jekyll Posts to dev.to](<https://www.juanvasquez.dev/blog/cross-posting-a-jekyll-blog-to-dev-to-complete/>)<br><sub>Oct 6, 2026</sub>
 My blog has been connected to dev.to’s “Publishing to DEV Community from RSS” for a long time. Every post I wrote showed up on dev.to as a draft, which sounds like the whole job…<br>
-<img src=".github/assets/divider.svg" width="100%" height="1" alt="">
-
-### [A Game About Juan, Installed by Juan](<https://www.juanvasquez.dev/blog/guacamelee/>)<br><sub>Oct 1, 2026</sub>
-I wanted Guacamelee! because it is about luchadores. Then I found out the luchador is called Juan Aguacate, which is my name, and wanting it turned into needing it. It is a…<br>
 <img src=".github/assets/divider.svg" width="100%" height="1" alt="">
 
 <!-- BLOG-POST-LIST:END -->
