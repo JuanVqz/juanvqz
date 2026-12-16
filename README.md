@@ -18,6 +18,10 @@ Read more at [juanvasquez.dev](https://www.juanvasquez.dev), or find me on [Link
 ### 📕 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+### [Freeing 87 GB on My Home Server: A Disk Cleanup Checklist](<https://www.juanvasquez.dev/blog/freeing-87-gb-on-a-home-server-disk-cleanup-checklist/>)<br><sub>Dec 15, 2026</sub>
+My home server runs Linux Mint on a 240 GB SSD while I wait for two 4 TB disks. df said 127 GB were used, and I was sure there wasn’t 127 GB of anything on that machine. By the end…<br>
+<img src=".github/assets/divider.svg" width="100%" height="1" alt="">
+
 ### [Rescuing 20,000 Immich Photos From Two No-Name SSDs](<https://www.juanvasquez.dev/blog/rescuing-immich-photos-from-no-name-ssds/>)<br><sub>Dec 8, 2026</sub>
 My home server ran Immich in Docker. The photos lived on two 1 TB SSDs, sold to me as Kingston, one per Immich install. Then the server started losing disks. I pulled both SSDs,…<br>
 <img src=".github/assets/divider.svg" width="100%" height="1" alt="">
@@ -52,10 +56,6 @@ I use oil.nvim daily as my file explorer in Neovim. It’s vim-vinegar style: yo
 
 ### [First Look at RomM: An App Store for Games I Already Own](<https://www.juanvasquez.dev/blog/first-look-at-romm/>)<br><sub>Oct 13, 2026</sub>
 I have two handhelds and a folder of games on my laptop. Getting a game from the laptop to a handheld meant shutting the console down, taking the SD card out, putting it in a…<br>
-<img src=".github/assets/divider.svg" width="100%" height="1" alt="">
-
-### [Cross-Posting Full Jekyll Posts to dev.to](<https://www.juanvasquez.dev/blog/cross-posting-a-jekyll-blog-to-dev-to-complete/>)<br><sub>Oct 6, 2026</sub>
-My blog has been connected to dev.to’s “Publishing to DEV Community from RSS” for a long time. Every post I wrote showed up on dev.to as a draft, which sounds like the whole job…<br>
 <img src=".github/assets/divider.svg" width="100%" height="1" alt="">
 
 <!-- BLOG-POST-LIST:END -->
