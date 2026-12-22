@@ -18,6 +18,10 @@ Read more at [juanvasquez.dev](https://www.juanvasquez.dev), or find me on [Link
 ### 📕 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+### [Releasing a Gem with release-please and Trusted Publishing](<https://www.juanvasquez.dev/blog/releasing-a-gem-with-release-please-and-trusted-publishing/>)<br><sub>Dec 22, 2026</sub>
+When I turned my dev.to fixes into jekyll-devto, I did not want the usual release routine: bump the version by hand, write the changelog, tag, gem build, gem push, type an MFA…<br>
+<img src=".github/assets/divider.svg" width="100%" height="1" alt="">
+
 ### [Freeing 87 GB on My Home Server: A Disk Cleanup Checklist](<https://www.juanvasquez.dev/blog/freeing-87-gb-on-a-home-server-disk-cleanup-checklist/>)<br><sub>Dec 15, 2026</sub>
 My home server runs Linux Mint on a 240 GB SSD while I wait for two 4 TB disks. df said 127 GB were used, and I was sure there wasn’t 127 GB of anything on that machine. By the end…<br>
 <img src=".github/assets/divider.svg" width="100%" height="1" alt="">
@@ -52,10 +56,6 @@ I wanted to run OpenClaw on native Linux hardware. The cheapest path? Repurpose 
 
 ### [Contributing to oil.nvim: Adding a Copy Path Keymap](<https://www.juanvasquez.dev/blog/contributing-to-oil-nvim-add-gy-keymap/>)<br><sub>Oct 20, 2026</sub>
 I use oil.nvim daily as my file explorer in Neovim. It’s vim-vinegar style: you edit the filesystem like a normal buffer. Last week, I wanted to copy a file path but couldn’t find…<br>
-<img src=".github/assets/divider.svg" width="100%" height="1" alt="">
-
-### [First Look at RomM: An App Store for Games I Already Own](<https://www.juanvasquez.dev/blog/first-look-at-romm/>)<br><sub>Oct 13, 2026</sub>
-I have two handhelds and a folder of games on my laptop. Getting a game from the laptop to a handheld meant shutting the console down, taking the SD card out, putting it in a…<br>
 <img src=".github/assets/divider.svg" width="100%" height="1" alt="">
 
 <!-- BLOG-POST-LIST:END -->
