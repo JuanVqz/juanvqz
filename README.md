@@ -18,6 +18,10 @@ Read more at [juanvasquez.dev](https://www.juanvasquez.dev), or find me on [Link
 ### 📕 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+### [Open a Server-Only Web App on Your Laptop With an SSH Tunnel](<https://www.juanvasquez.dev/blog/open-a-server-only-web-app-on-your-laptop-with-an-ssh-tunnel/>)<br><sub>Dec 29, 2026</sub>
+My home server runs Immich in Docker. On purpose, it only listens on the server itself: 127.0.0.1:2283. Nothing else on my network can reach it, not even my Mac sitting next to it.…<br>
+<img src=".github/assets/divider.svg" width="100%" height="1" alt="">
+
 ### [Releasing a Gem with release-please and Trusted Publishing](<https://www.juanvasquez.dev/blog/releasing-a-gem-with-release-please-and-trusted-publishing/>)<br><sub>Dec 22, 2026</sub>
 When I turned my dev.to fixes into jekyll-devto, I did not want the usual release routine: bump the version by hand, write the changelog, tag, gem build, gem push, type an MFA…<br>
 <img src=".github/assets/divider.svg" width="100%" height="1" alt="">
@@ -52,10 +56,6 @@ The Bet I Made Earlier A few months ago I moved a whole app from HAML to ERB. Th
 
 ### [Linux Mint on a MacBook Pro 2015: Getting Wi-Fi Working Offline](<https://www.juanvasquez.dev/blog/linux-mint-on-macbook-pro-2015-wifi-drivers/>)<br><sub>Oct 27, 2026</sub>
 I wanted to run OpenClaw on native Linux hardware. The cheapest path? Repurpose my old MacBook Pro 2015 sitting in a drawer. I installed Linux Mint, rebooted, and immediately hit a…<br>
-<img src=".github/assets/divider.svg" width="100%" height="1" alt="">
-
-### [Contributing to oil.nvim: Adding a Copy Path Keymap](<https://www.juanvasquez.dev/blog/contributing-to-oil-nvim-add-gy-keymap/>)<br><sub>Oct 20, 2026</sub>
-I use oil.nvim daily as my file explorer in Neovim. It’s vim-vinegar style: you edit the filesystem like a normal buffer. Last week, I wanted to copy a file path but couldn’t find…<br>
 <img src=".github/assets/divider.svg" width="100%" height="1" alt="">
 
 <!-- BLOG-POST-LIST:END -->
